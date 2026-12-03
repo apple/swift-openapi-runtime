@@ -31,7 +31,6 @@ jobs:
       macos_xcode_versions: '["latest-beta"]'
       xcode_scheme: swift-openapi-runtime
       xcode_targets: '["macOS", "Catalyst", "iOS", "watchOS", "tvOS", "visionOS"]'
-      # The Wasm SDKs can't build Foundation for this package.
       enable_wasm_sdk_build: false
       enable_embedded_wasm_sdk_build: false
 
