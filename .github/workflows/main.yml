@@ -29,6 +29,8 @@ jobs:
       xcode_targets: '["macOS", "Catalyst", "iOS", "watchOS", "tvOS", "visionOS"]'
       enable_wasm_sdk_build: false
       enable_embedded_wasm_sdk_build: false
+      # Disabled until https://github.com/swiftlang/github-workflows/issues/371 is fixed.
+      enable_macos_swiftly: false
 
   integration-test:
     name: Integration test
